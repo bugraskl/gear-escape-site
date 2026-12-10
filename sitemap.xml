@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://gearescape.bugra.work/</loc></url>
-<url><loc>https://gearescape.bugra.work/support.html</loc></url>
-<url><loc>https://gearescape.bugra.work/privacy.html</loc></url>
-<url><loc>https://gearescape.bugra.work/terms.html</loc></url>
-<url><loc>https://gearescape.bugra.work/delete-data.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://gearescape.bugra.work/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://gearescape.bugra.work/"/><xhtml:link rel="alternate" hreflang="tr" href="https://gearescape.bugra.work/tr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://gearescape.bugra.work/"/></url>
+<url><loc>https://gearescape.bugra.work/tr/</loc><lastmod>2026-12-10</lastmod><xhtml:link rel="alternate" hreflang="en" href="https://gearescape.bugra.work/"/><xhtml:link rel="alternate" hreflang="tr" href="https://gearescape.bugra.work/tr/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://gearescape.bugra.work/"/></url>
+<url><loc>https://gearescape.bugra.work/support.html</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://gearescape.bugra.work/privacy.html</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://gearescape.bugra.work/terms.html</loc><lastmod>2026-12-10</lastmod></url>
+<url><loc>https://gearescape.bugra.work/delete-data.html</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>

@@ -1,7 +1,15 @@
 // Language: ?lang= > saved choice > browser language. English is the no-JS default.
+// The home page has one URL per language (/ and /tr/, data-url-* on <html>); the other pages switch in place.
 (function () {
   var d = document.documentElement;
+  var fixed = d.classList.contains("tr") ? "tr" : null; // /tr/ is prebuilt Turkish
+  function go(l) {
+    var u = d.getAttribute("data-url-" + l);
+    if (u) location.replace(u + location.hash);
+    return !!u;
+  }
   function get() {
+    if (fixed) return fixed;
     var q = new URLSearchParams(location.search).get("lang");
     if (q === "tr" || q === "en") return q;
     try { var s = localStorage.getItem("ge-lang"); if (s) return s; } catch (e) {}
@@ -23,6 +31,7 @@
     // pause the video of the hidden language
     document.querySelectorAll("video").forEach(function (v) { if (!v.offsetParent) v.pause(); });
   }
+  if (get() === "tr" && !fixed && go("tr")) return;
   set(get(), false);
   var calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   var IO = "IntersectionObserver" in window;
@@ -40,7 +49,10 @@
   document.addEventListener("DOMContentLoaded", function () {
     set(d.lang, false);
     document.querySelectorAll(".lang button").forEach(function (b) {
-      b.addEventListener("click", function () { set(b.value, true); });
+      b.addEventListener("click", function () {
+        try { localStorage.setItem("ge-lang", b.value); } catch (e) {}
+        if (!go(b.value)) set(b.value, true);
+      });
     });
     if (!IO) return;
 

@@ -1,0 +1,22 @@
+# Gear Escape: Machine Puzzle
+
+> Gear Escape is a free, calm mechanical puzzle game for iPhone and Android by Buğra Şıkel (https://bugra.work). Turn the crank, lift each gear when its notch meets the arrow, and free the glowing Mechanical Core. 2000 levels, each one checked by a solver so it can always be solved.
+
+- Platforms: iOS (live on the App Store), Android (Google Play, closed testing; public release coming).
+- Price: free, with optional in-app purchases and rewarded ads.
+- Languages: the game is localized; this site is in English and Turkish.
+- Features: a workshop to upgrade, a win-streak multiplier, a daily puzzle, a global leaderboard, Relax Mode (no energy, no move limit), and a four-step hint that shows the gear, the direction, a preview, and finally plays the move.
+- Developer: Buğra Şıkel, Bursa, Türkiye. Contact: see the support page.
+
+## Pages
+
+- [Home (English)](https://gearescape.bugra.work/): what the game is, how to play, features, screenshots and video
+- [Ana sayfa (Türkçe)](https://gearescape.bugra.work/tr/): the same page in Turkish
+- [Support and FAQ](https://gearescape.bugra.work/support.html): contact, levels, energy, purchases, refunds
+- [Privacy Policy](https://gearescape.bugra.work/privacy.html)
+- [Terms of Use](https://gearescape.bugra.work/terms.html)
+- [Delete your data](https://gearescape.bugra.work/delete-data.html)
+
+## Download
+
+- [App Store](https://apps.apple.com/app/gear-escape-machine-puzzle/id6842415312)
