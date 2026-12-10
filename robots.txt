@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gearescape.bugra.work/sitemap.xml

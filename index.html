@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en" data-title-en="Gear Escape: Machine Puzzle – turn the crank, free the core" data-title-tr="Gear Escape: Dişli Bulmaca – krankı çevir, çekirdeği kurtar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gear Escape: Machine Puzzle – turn the crank, free the core</title>
+<meta name="description" content="Gear Escape is a calm mechanical puzzle for iPhone and Android. Turn the crank, lift each gear when its notch meets the arrow and free the glowing Mechanical Core. 2000 solvable levels.">
+<meta name="theme-color" content="#0c0f2a">
+<link rel="canonical" href="https://gearescape.bugra.work/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Baloo2-ExtraBold.ttf" as="font" type="font/ttf" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Gear Escape: Machine Puzzle">
+<meta property="og:description" content="Turn the crank, lift the gears in order and free the glowing Mechanical Core. 2000 solvable levels.">
+<meta property="og:url" content="https://gearescape.bugra.work/">
+<meta property="og:image" content="https://gearescape.bugra.work/assets/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6842415312">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Gear Escape: Machine Puzzle","operatingSystem":"iOS, Android","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"installUrl":"https://apps.apple.com/app/gear-escape-machine-puzzle/id6842415312","image":"https://gearescape.bugra.work/assets/img/icon-512.webp","author":{"@type":"Person","name":"Buğra Şıkel"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="en">Skip to content</span><span class="tr">İçeriğe geç</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cog" viewBox="-50 -50 100 100">
+    <g fill="currentColor">
+      <circle r="35"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(40)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(80)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(120)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(160)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(200)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(240)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(280)"/>
+      <rect x="-8" y="-49" width="16" height="20" rx="4" transform="rotate(320)"/>
+    </g>
+    <circle r="13" fill="#0c0f2a"/>
+    <circle r="50" fill="none"/><!-- symmetric bbox so CSS rotation stays centred -->
+  </symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/img/icon-192.png" alt="" width="38" height="38">Gear Escape</a>
+    <nav class="nav" aria-label="Main">
+      <a href="#how"><span class="en">How to play</span><span class="tr">Nasıl oynanır</span></a>
+      <a href="#features"><span class="en">Features</span><span class="tr">Özellikler</span></a>
+      <a href="#screens"><span class="en">Screens</span><span class="tr">Görseller</span></a>
+      <a href="#support"><span class="en">Support</span><span class="tr">Destek</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <button type="button" value="en" aria-pressed="true">EN</button>
+      <button type="button" value="tr" aria-pressed="false">TR</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+  <!-- meshed chain: same tooth count, every gear pre-rotated 10deg so tooth meets gap, alternate directions -->
+  <svg class="mesh" style="width:620px;right:-190px;top:-60px" viewBox="-70 -120 320 240" aria-hidden="true">
+    <g transform="rotate(-28 84 0)">
+      <g><g class="g" style="color:var(--gold-2)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+      <g transform="translate(84 0)"><g class="g r" style="color:var(--violet)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+      <g transform="translate(168 0)"><g class="g" style="color:var(--cyan)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+    </g>
+  </svg>
+  <svg class="mesh" style="width:300px;left:-120px;bottom:-20px" viewBox="-60 -60 204 120" aria-hidden="true">
+    <g><g class="g r" style="color:var(--pink)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+    <g transform="translate(84 0)"><g class="g" style="color:var(--blue)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <img class="logo en" src="assets/img/logo-en.webp" alt="Gear Escape – Mechanical Puzzle" width="720" height="604">
+      <img class="logo tr" src="assets/img/logo-tr.webp" alt="Gear Escape – Mekanik Bulmaca" width="720" height="604">
+      <h1 id="hero-title">
+        <span class="en">Turn the crank. Lift the gears in order. <b>Free the glowing core.</b></span>
+        <span class="tr">Krankı çevir. Dişlileri sırayla çıkar. <b>Parlayan çekirdeği kurtar.</b></span>
+      </h1>
+      <p class="lead">
+        <span class="en">A calm, clever gear puzzle for one finger. 2000 levels, every one checked by a solver, so every puzzle can be solved. No rush, no timer, works offline.</span>
+        <span class="tr">Tek parmakla oynanan sakin ve zekice bir dişli bulmacası. 2000 bölümün her biri bir çözücüyle denendi, yani her bulmaca çözülebilir. Acele yok, süre yok, çevrimdışı çalışır.</span>
+      </p>
+      <div class="cta">
+        <a class="btn btn-green" href="https://apps.apple.com/app/gear-escape-machine-puzzle/id6842415312" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1.5 1.5 0 0 1 1.5 1.5v8.4l2.9-2.9a1.5 1.5 0 1 1 2.1 2.1l-5.5 5.5a1.5 1.5 0 0 1-2 0L5.5 12a1.5 1.5 0 1 1 2.1-2.1l2.9 2.9V4.5A1.5 1.5 0 0 1 12 3Zm-7 16h14a1.5 1.5 0 0 1 0 3H5a1.5 1.5 0 0 1 0-3Z"/></svg>
+          <span><small class="en">Download on the</small><small class="tr">Hemen indir</small>App Store</span>
+        </a>
+        <span class="btn btn-purple" aria-disabled="true">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20Zm0 3a1.5 1.5 0 0 0-1.5 1.5V12c0 .4.2.8.4 1.1l3.5 3.5a1.5 1.5 0 1 0 2.1-2.1l-3-3V6.5A1.5 1.5 0 0 0 12 5Z"/></svg>
+          <span><small class="en">Coming soon on</small><small class="tr">Çok yakında</small>Google Play</span>
+        </span>
+      </div>
+      <p class="note">
+        <span class="en">Android is in closed testing. Testers can join from the <a href="https://play.google.com/apps/testing/app.gearescape.mobile" rel="noopener">Google Play test page</a>.</span>
+        <span class="tr">Android sürümü kapalı testte. Test katılımcıları <a href="https://play.google.com/apps/testing/app.gearescape.mobile" rel="noopener">Google Play test sayfasından</a> katılabilir.</span>
+      </p>
+    </div>
+    <div class="stage">
+      <div class="phone">
+        <video class="loop en" muted loop playsinline preload="none" poster="assets/video/poster-en.webp" width="540" height="960" aria-label="Gear Escape gameplay playing on a phone"><source src="assets/video/hero-en.mp4" type="video/mp4"></video>
+        <video class="loop tr" muted loop playsinline preload="none" poster="assets/video/poster-tr.webp" width="540" height="960" aria-label="Telefonda oynanan Gear Escape"><source src="assets/video/hero-tr.mp4" type="video/mp4"></video>
+      </div>
+      <img class="appicon" src="assets/img/icon-512.webp" alt="" width="512" height="512">
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <ul class="facts">
+    <li><b data-count="2000">2000</b><span class="en">levels</span><span class="tr">bölüm</span></li>
+    <li><b data-count="100" data-suffix="%">100%</b><span class="en">solvable, solver-checked</span><span class="tr">çözülebilir, çözücüyle denendi</span></li>
+    <li><b>0</b><span class="en">timers, play at your pace</span><span class="tr">süre sınırı, kendi hızında</span></li>
+    <li><b>6</b><span class="en">languages, works offline</span><span class="tr">dil, çevrimdışı çalışır</span></li>
+  </ul>
+</div>
+
+<section id="how" class="center" aria-labelledby="how-title">
+  <div class="wrap">
+    <span class="eyebrow"><span class="en">How to play</span><span class="tr">Nasıl oynanır</span></span>
+    <h2 id="how-title" class="title"><span class="en">Three moves to master</span><span class="tr">Üç hamlede ustalaş</span></h2>
+    <p class="lead"><span class="en">Every gear has a notch and an arrow. Line them up, pull the gear out, and clear the way to the core.</span><span class="tr">Her dişlinin bir çentiği ve bir oku var. İkisini hizala, dişliyi çek ve çekirdeğe giden yolu aç.</span></p>
+    <div class="replay">
+      <div class="board">
+        <video class="loop" muted loop playsinline preload="none" poster="assets/video/replay-poster.webp" width="480" height="542" aria-label="Replay of a level being solved / Çözülen bir bölümün tekrarı"><source src="assets/video/replay.mp4" type="video/mp4"></video>
+        <span class="tag"><i></i>REPLAY</span>
+      </div>
+      <div>
+        <h3 class="title" style="font-size:clamp(1.5rem,3.6vw,2rem)"><span class="en">Watch a level unfold</span><span class="tr">Bir bölümü izle</span></h3>
+        <p class="lead"><span class="en">Real gameplay from the tutorial: turn the crank, wait for the notch, lift. Each gear you remove changes how the rest of the machine moves.</span><span class="tr">Öğreticiden gerçek oynanış: krankı çevir, çentiği bekle, çıkar. Çıkardığın her dişli makinenin geri kalanının nasıl döndüğünü değiştirir.</span></p>
+      </div>
+    </div>
+    <div class="steps">
+      <article class="step panel">
+        <img src="assets/img/step-5.webp" alt="A finger turns the yellow crank gear and the whole train rotates" data-alt-tr="Parmak sarı krank dişlisini çeviriyor, tüm dizi dönüyor" width="480" height="606" loading="lazy">
+        <h3><span class="en">Turn the crank</span><span class="tr">Krankı çevir</span></h3>
+        <p><span class="en">Spin the gold crank gear. Every meshed gear turns with it, each its own way.</span><span class="tr">Altın krank dişlisini döndür. Ona kenetli her dişli kendi yönünde onunla döner.</span></p>
+      </article>
+      <article class="step panel">
+        <img src="assets/img/step-9.webp" alt="A gear is lifted out when its notch meets its arrow" data-alt-tr="Çentiği okuna geldiğinde bir dişli yerinden çıkarılıyor" width="480" height="606" loading="lazy">
+        <h3><span class="en">Lift on the mark</span><span class="tr">Hizada çıkar</span></h3>
+        <p><span class="en">When a notch meets its arrow, tap to lift that gear out. Upper layers come off first.</span><span class="tr">Çentik okuyla buluşunca dokun ve dişliyi çıkar. Önce üst katmanlar kalkar.</span></p>
+      </article>
+      <article class="step panel">
+        <img class="en" src="assets/img/step-21.webp" alt="Level complete card with three stars, streak multiplier and workshop bonus" width="480" height="606" loading="lazy">
+        <img class="tr" src="assets/img/step-21-tr.webp" alt="Seri çarpanı ve atölye bonusuyla üç yıldızlı bölüm tamamlandı kartı" width="480" height="606" loading="lazy">
+        <h3><span class="en">Free the core</span><span class="tr">Çekirdeği kurtar</span></h3>
+        <p><span class="en">Clear the gears in the right order within the move limit, and the Mechanical Core breaks free.</span><span class="tr">Dişlileri hamle sınırı içinde doğru sırayla çıkar, Mekanik Çekirdek özgür kalsın.</span></p>
+      </article>
+    </div>
+    <ul class="chips" aria-label="Mechanics">
+      <li><i style="background:var(--gold)"></i><span class="en">Layers</span><span class="tr">Katmanlar</span></li>
+      <li><i style="background:var(--red)"></i><span class="en">Locks and keys</span><span class="tr">Kilitler ve anahtarlar</span></li>
+      <li><i style="background:var(--blue)"></i><span class="en">One-way ratchets</span><span class="tr">Tek yönlü çarklar</span></li>
+      <li><i style="background:var(--green)"></i><span class="en">Spring gears</span><span class="tr">Yaylı dişliler</span></li>
+      <li><i style="background:var(--pink)"></i><span class="en">Double marks</span><span class="tr">Çift işaretler</span></li>
+      <li><i style="background:var(--violet)"></i><span class="en">Gear loops that jam</span><span class="tr">Sıkışan dişli döngüleri</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="features" aria-labelledby="feat-title">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><span class="en">Features</span><span class="tr">Özellikler</span></span>
+      <h2 id="feat-title" class="title"><span class="en">More than a puzzle</span><span class="tr">Bulmacadan fazlası</span></h2>
+    </div>
+    <div class="grid">
+      <article class="feature wide panel purple">
+        <div>
+          <img class="ic" src="assets/img/icons/workshop.webp" alt="" width="60" height="60">
+          <span class="badge"><span class="en">New in 1.0.4</span><span class="tr">1.0.4 ile yeni</span></span>
+          <h3><span class="en">Build your workshop</span><span class="tr">Atölyeni kur</span></h3>
+          <p><span class="en">Spend the cogs you earn on benches, machines, lights and decor. Your workshop grows through five tiers, from apprentice corner to master laboratory, and your newest Energy Core floats in the showcase.</span><span class="tr">Kazandığın çarkları tezgâh, makine, ışık ve dekora harca. Atölyen çırak köşesinden usta laboratuvarına beş kademede büyür; en yeni Enerji Çekirdeğin vitrinde süzülür.</span></p>
+          <div class="thumbs">
+            <img src="assets/img/workshop-1.webp" alt="Level 2 workshop: wooden bench and tools" data-alt-tr="2. seviye atölye: ahşap tezgâh ve aletler" width="600" height="615" loading="lazy">
+            <img src="assets/img/workshop-3.webp" alt="Level 4 Advanced Lab: brick walls, clock and press" data-alt-tr="4. seviye İleri Laboratuvar: tuğla duvar, saat ve pres" width="600" height="615" loading="lazy">
+          </div>
+        </div>
+        <figure>
+          <img class="shot" src="assets/img/workshop-5.webp" alt="Level 5 Master Lab: riveted steel panels and a skylight" data-alt-tr="5. seviye Usta Laboratuvarı: perçinli çelik paneller ve tavan penceresi" width="600" height="615" loading="lazy">
+        </figure>
+      </article>
+
+      <article class="feature panel">
+        <img class="ic" src="assets/img/icons/streak.webp" alt="" width="60" height="60">
+        <span class="badge"><span class="en">New in 1.0.4</span><span class="tr">1.0.4 ile yeni</span></span>
+        <h3><span class="en">Streak multiplier</span><span class="tr">Seri çarpanı</span></h3>
+        <p><span class="en">Win levels in a row and your rewards multiply. Keep the streak alive, or protect it with a Streak Shield.</span><span class="tr">Bölümleri üst üste kazan, ödüllerin katlansın. Seriyi koru ya da Seri Kalkanı ile güvenceye al.</span></p>
+        <ol class="ladder" aria-label="Streak steps">
+          <li style="--i:0"><b>x2</b><span class="en">5 wins</span><span class="tr">5 galibiyet</span></li>
+          <li style="--i:1"><b>x3</b><span class="en">15 wins</span><span class="tr">15 galibiyet</span></li>
+          <li style="--i:2"><b>x4</b><span class="en">30 wins</span><span class="tr">30 galibiyet</span></li>
+          <li style="--i:3"><b>x5</b><span class="en">50 wins</span><span class="tr">50 galibiyet</span></li>
+        </ol>
+      </article>
+
+      <article class="feature panel">
+        <img class="ic" src="assets/img/icons/calendar.webp" alt="" width="60" height="60">
+        <h3><span class="en">Daily puzzle</span><span class="tr">Günlük bulmaca</span></h3>
+        <p><span class="en">A fresh hand-picked puzzle every day, playable whenever you like, without energy. Come back daily for streak bonuses and gifts.</span><span class="tr">Her gün özenle seçilmiş yeni bir bulmaca; istediğin zaman, enerji harcamadan oynanır. Seri bonusları ve hediyeler için her gün uğra.</span></p>
+      </article>
+
+      <article class="feature panel">
+        <img class="ic" src="assets/img/icons/podium.webp" alt="" width="60" height="60">
+        <h3><span class="en">Global leaderboard</span><span class="tr">Küresel sıralama</span></h3>
+        <p><span class="en">Climb the world ranking with your highest level and stars. You get a playful automatic pseudonym, so you never have to share your name.</span><span class="tr">En yüksek bölümün ve yıldızlarınla dünya sıralamasında yüksel. Sana eğlenceli bir otomatik takma ad verilir, adını paylaşman gerekmez.</span></p>
+      </article>
+
+      <article class="feature panel">
+        <img class="ic" src="assets/img/icons/bulb.webp" alt="" width="60" height="60">
+        <h3><span class="en">Smart hints, Relax Mode</span><span class="tr">Akıllı ipucu, Rahat Mod</span></h3>
+        <p><span class="en">Stuck? The four-step hint shows which gear, which way, a preview, then plays the move. Relax Mode has no energy and no move limit.</span><span class="tr">Takıldın mı? Dört aşamalı ipucu hangi dişli, hangi yön, bir önizleme gösterir ve sonunda hamleyi oynar. Rahat Mod'da enerji ve hamle sınırı yoktur.</span></p>
+      </article>
+    </div>
+    <div class="mini">
+      <div><h3><span class="en">Energy Cores</span><span class="tr">Enerji Çekirdekleri</span></h3><p><span class="en">Collect glowing cores and trophies as you climb the islands.</span><span class="tr">Adaları tırmanırken parlayan çekirdekler ve kupalar topla.</span></p></div>
+      <div><h3><span class="en">Fair free-to-play</span><span class="tr">Adil ücretsiz oyun</span></h3><p><span class="en">No loot boxes, no gambling, no chat. Rewarded ads are optional.</span><span class="tr">Ganimet kutusu, kumar, sohbet yok. Ödüllü reklamlar isteğe bağlı.</span></p></div>
+      <div><h3><span class="en">Private by design</span><span class="tr">Gizlilik öncelikli</span></h3><p><span class="en">No sign-up, no email. An anonymous id is all the game needs.</span><span class="tr">Kayıt yok, e-posta yok. Oyunun ihtiyacı yalnızca anonim bir kimlik.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screens" aria-labelledby="screens-title">
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><span class="en">Screens</span><span class="tr">Görseller</span></span>
+      <h2 id="screens-title" class="title"><span class="en">Take a look inside</span><span class="tr">İçeriye bir göz at</span></h2>
+    </div>
+    <div class="rail en" tabindex="0" aria-label="Screenshots">
+      <figure><img src="assets/img/shots/en-1.webp" alt="Main menu: Play, win streak and workshop progress" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/en-2.webp" alt="Turn the crank and the whole gear train turns with it" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/en-3.webp" alt="Lift gears in order: locks, keys and more" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/en-4.webp" alt="Level complete: streak multiplier and workshop bonus" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/en-5.webp" alt="Buy the next workshop tier with the coins you earn" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/en-6.webp" alt="The workshop at Level 5, Master Lab" width="540" height="960" loading="lazy"></figure>
+    </div>
+    <div class="rail tr" tabindex="0" aria-label="Ekran görüntüleri">
+      <figure><img src="assets/img/shots/tr-1.webp" alt="Ana menü: Oyna, galibiyet serisi ve atölye ilerlemesi" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/tr-2.webp" alt="Krankı çevir, tüm dişli dizisi onunla döner" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/tr-3.webp" alt="Dişlileri sırayla çıkar: kilitler, anahtarlar ve fazlası" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/tr-4.webp" alt="Bölüm tamamlandı: seri çarpanı ve atölye bonusu" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/tr-5.webp" alt="Kazandığın jetonlarla atölyenin sonraki seviyesini al" width="540" height="960" loading="lazy"></figure>
+      <figure><img src="assets/img/shots/tr-6.webp" alt="5. seviyede atölye: Usta Laboratuvarı" width="540" height="960" loading="lazy"></figure>
+    </div>
+
+    <div class="video">
+      <video class="en" controls playsinline preload="none" poster="assets/video/poster-en.webp" width="540" height="960" aria-label="Gear Escape gameplay preview">
+        <source src="assets/video/preview-en.mp4" type="video/mp4">
+      </video>
+      <video class="tr" controls playsinline preload="none" poster="assets/video/poster-tr.webp" width="540" height="960" aria-label="Gear Escape oynanış önizlemesi">
+        <source src="assets/video/preview-tr.mp4" type="video/mp4">
+      </video>
+      <div>
+        <h3 class="title" style="font-size:clamp(1.6rem,4vw,2.2rem)"><span class="en">See it in motion</span><span class="tr">Hareket halinde izle</span></h3>
+        <p class="lead"><span class="en">20 seconds of real gameplay: the crank, the notches, the moment the core breaks free and the workshop you build with your coins.</span><span class="tr">20 saniyelik gerçek oynanış: krank, çentikler, çekirdeğin özgür kaldığı an ve jetonlarınla kurduğun atölye.</span></p>
+        <p class="note"><span class="en">Also on YouTube: <a href="https://youtu.be/SaAD2BQwrFA" rel="noopener">trailer</a> · <a href="https://youtube.com/shorts/L2VGXk-7Hyc" rel="noopener">short</a></span><span class="tr">YouTube'da da: <a href="https://youtu.be/36ZADaezcWc" rel="noopener">tanıtım</a> · <a href="https://youtube.com/shorts/BiS_tqpaFqY" rel="noopener">kısa video</a></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="support" aria-labelledby="support-title" style="position:relative;overflow:hidden">
+  <svg class="mesh" style="width:280px;right:-90px;top:10px" viewBox="-60 -60 204 120" aria-hidden="true">
+    <g transform="rotate(35 42 0)">
+      <g><g class="g" style="color:var(--gold-2)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+      <g transform="translate(84 0)"><g class="g r" style="color:var(--green)"><use href="#cog" x="-50" y="-50" width="100" height="100" transform="rotate(10)"/></g></g>
+    </g>
+  </svg>
+  <div class="wrap">
+    <div class="center">
+      <span class="eyebrow"><span class="en">Support</span><span class="tr">Destek</span></span>
+      <h2 id="support-title" class="title"><span class="en">Need a hand?</span><span class="tr">Yardım lazım mı?</span></h2>
+    </div>
+    <div class="contact">
+      <div class="panel purple">
+        <h3 style="font-size:1.4rem"><span class="en">Write to us</span><span class="tr">Bize yaz</span></h3>
+        <p class="mail"><a href="mailto:bugraskl@gmail.com?subject=Gear%20Escape">bugraskl@gmail.com</a></p>
+        <p style="color:var(--muted);margin:0"><span class="en">Include your phone model, the level number and what happened. We usually answer within two working days.</span><span class="tr">Telefon modelini, bölüm numarasını ve ne olduğunu yaz. Genellikle iki iş günü içinde yanıtlıyoruz.</span></p>
+        <p style="margin:16px 0 0"><a href="support.html"><span class="en">All support answers</span><span class="tr">Tüm destek yanıtları</span> →</a></p>
+      </div>
+      <div>
+        <details>
+          <summary><span class="en">I'm stuck on a level.</span><span class="tr">Bir bölümde takıldım.</span></summary>
+          <p><span class="en">Every level has been checked by a solver and can be solved. Use the hint button: it shows which gear, which way, a preview, and finally plays the move for you.</span><span class="tr">Her bölüm bir çözücüyle denendi ve çözülebilir. İpucu düğmesini kullan: hangi dişli, hangi yön, bir önizleme gösterir ve sonunda hamleyi senin yerine oynar.</span></p>
+        </details>
+        <details>
+          <summary><span class="en">I bought something but didn't get it.</span><span class="tr">Satın aldım ama gelmedi.</span></summary>
+          <p><span class="en">Open the Shop and tap Restore purchases. If that doesn't help, email us with the purchase date and the order number from your App Store or Google Play receipt.</span><span class="tr">Mağaza'yı aç ve Satın alımları geri yükle'ye dokun. Olmazsa satın alma tarihini ve App Store ya da Google Play makbuzundaki sipariş numarasını e-postayla gönder.</span></p>
+        </details>
+        <details>
+          <summary><span class="en">How do I delete my data?</span><span class="tr">Verilerimi nasıl silerim?</span></summary>
+          <p><span class="en">In the game: Settings → Delete my data. Or see the <a href="delete-data.html">data deletion page</a>.</span><span class="tr">Oyunda: Ayarlar → Verilerimi sil. Ya da <a href="delete-data.html">veri silme sayfasına</a> bak.</span></p>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Buğra Şıkel · Bursa, Türkiye</span>
+    <nav aria-label="Legal">
+      <a href="support.html"><span class="en">Support</span><span class="tr">Destek</span></a>
+      <a href="privacy.html"><span class="en">Privacy Policy</span><span class="tr">Gizlilik Politikası</span></a>
+      <a href="terms.html"><span class="en">Terms of Use</span><span class="tr">Kullanım Şartları</span></a>
+      <a href="delete-data.html"><span class="en">Delete your data</span><span class="tr">Verilerini sil</span></a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
